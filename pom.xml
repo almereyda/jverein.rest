@@ -5,8 +5,8 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>io.github.openjverein</groupId>
-  <artifactId>jverein</artifactId>
-  <version>3.2.0</version>
+  <artifactId>jverein.rest</artifactId>
+  <version>0.0.0-0</version>
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -225,9 +225,9 @@
   </dependencies>
 
   <scm>
-    <connection>scm:git:https://github.com/openjverein/jverein.git</connection>
-    <developerConnection>scm:git:https://github.com/openjverein/jverein.git</developerConnection>
+    <connection>scm:git:https://github.com/lenislas/jverein.rest.git</connection>
+    <developerConnection>scm:git:https://github.com/lenislas/jverein.rest.git</developerConnection>
     <tag>HEAD</tag>
-    <url>https://github.com/openjverein/jverein</url>
+    <url>https://github.com/lenislas/jverein.rest</url>
   </scm>
 </project>

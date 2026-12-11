@@ -6,8 +6,8 @@
         name="jverein.rest" version="1.1.0" class="de.jost_net.JVerein.rest.Plugin">
 
   <description>Rest Schnittstelle für Jverein</description>
-  <url>https://github.com/openjverein/jverein.rest</url>
-  <homepage validate="true">https://github.com/openjverein/jverein.rest</homepage>
+  <url>https://github.com/lenislas/jverein.rest</url>
+  <homepage validate="true">https://github.com/lenislas/jverein.rest</homepage>
   <license>GPL - http://www.gnu.org/copyleft/gpl.html</license>
 
   <requires jameica="2.10.0+">
