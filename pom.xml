@@ -18,6 +18,46 @@
     <swt.version>4.33</swt.version>
   </properties>
 
+  <build>
+    <sourceDirectory>src/de/jost_net/JVerein/rest/</sourceDirectory>
+    <testSourceDirectory>src/test/</testSourceDirectory>
+    <outputDirectory>target/</outputDirectory>
+    <finalName>${project.artifactId}</finalName>
+
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-jar-plugin</artifactId>
+        <version>3.1.2</version>
+        <configuration>
+          <includes>
+            <include>de/jost_net/JVerein/**/*</include>
+          </includes>
+        </configuration>
+      </plugin>
+      <plugin>
+        <artifactId>maven-assembly-plugin</artifactId>
+        <version>3.8.0</version>
+        <configuration>
+          <appendAssemblyId>false</appendAssemblyId>
+          <descriptors>
+            <descriptor>${basedir}/src/assembly/release.xml</descriptor>
+          </descriptors>
+          <outputDirectory>${project.basedir}/releases/${project.version}/</outputDirectory>
+        </configuration>
+        <executions>
+          <execution>
+            <id>create-archive</id>
+            <phase>package</phase>
+            <goals>
+              <goal>single</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+  </build>
+
   <dependencies>
     <dependency>
       <groupId>javax.activation</groupId>
