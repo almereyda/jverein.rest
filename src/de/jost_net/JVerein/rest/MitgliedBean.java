@@ -452,7 +452,7 @@ public class MitgliedBean implements AutoRestBean {
 
       String betrag = request.getParameter("betrag");
       if (betrag != null && betrag.length() != 0) {
-        z.setBetrag(new BigDecimal(betrag));
+        z.setBetrag(Double.valueOf(betrag));
       } else throw new ApplicationException("Bitte Betrag angeben");
 
       String startdatum = request.getParameter("startdatum");
@@ -694,7 +694,7 @@ public class MitgliedBean implements AutoRestBean {
         "individuellerbeitrag"
       );
       if (individuellerBeitrag != null) {
-        m.setIndividuellerBeitrag(new BigDecimal(individuellerBeitrag));
+        m.setIndividuellerBeitrag(Double.valueOf(individuellerBeitrag));
       } else {
         m.setIndividuellerBeitrag(null);
       }
@@ -789,7 +789,7 @@ public class MitgliedBean implements AutoRestBean {
     if (email != null && email.length() != 0) {
       try {
         EmailValidator.isValid(email);
-      } catch (AddressException ex) {
+      } catch (javax.mail.internet.AddressException ex) {
         throw new ApplicationException("Ungültige Email: " + email);
       }
       m.setEmail(email);
