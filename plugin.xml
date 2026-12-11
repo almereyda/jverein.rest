@@ -23,4 +23,3 @@
     <include>.*\.class</include>
   </classfinder>
 </plugin>
-

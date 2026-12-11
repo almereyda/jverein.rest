@@ -62,7 +62,7 @@ public class MitgliedBean implements AutoRestBean
 
   /**
    * Liefert die Mitglieder
-   * 
+   *
    * @return Liste der Mitglieder im JSON-Format.
    * @throws Exception
    */
@@ -76,7 +76,7 @@ public class MitgliedBean implements AutoRestBean
 
   /**
    * Liefert ein Mitglieder
-   * 
+   *
    * @param id
    *          ID des Mitglieds.
    * @return Mitglied im JSON-Format.
@@ -92,7 +92,7 @@ public class MitgliedBean implements AutoRestBean
 
   /**
    * Erstellt ein neues Mitglied.
-   * 
+   *
    * @return Die Eigenschaften des erstellten Mitglies.
    * @throws Exception
    */
@@ -173,7 +173,7 @@ public class MitgliedBean implements AutoRestBean
 
   /**
    * Listet die Eigenschaften ein Mitglied.
-   * 
+   *
    * @return Die Eigenschaften des Mitglies.
    * @throws Exception
    */
@@ -196,7 +196,7 @@ public class MitgliedBean implements AutoRestBean
 
   /**
    * Listet die Zusatzfelder eines Mitglied.
-   * 
+   *
    * @return Die Zusatzfelder des Mitglies.
    * @throws Exception
    */
@@ -349,11 +349,11 @@ public class MitgliedBean implements AutoRestBean
 
     return JsonUtil.toJson(list);
   }
-  
+
 
   /**
    * Listet die zusatzbeitraege eines Mitglied.
-   * 
+   *
    * @return Die zusatzbeiträge des Mitglies.
    * @throws Exception
    */
@@ -367,10 +367,10 @@ public class MitgliedBean implements AutoRestBean
 
     return JsonUtil.toJson(it);
   }
-  
+
   /**
    * Listet die offenen zusatzbeitraege eines Mitglied.
-   * 
+   *
    * @return Die offenen zusatzbeiträge des Mitglies.
    * @throws Exception
    */
@@ -382,7 +382,7 @@ public class MitgliedBean implements AutoRestBean
     DBIterator<Zusatzbetrag> it = Einstellungen.getDBService()
         .createList(Zusatzbetrag.class);
     it.addFilter("mitglied = ?", id);
-    
+
     while(it.hasNext())
     {
       Zusatzbetrag z = it.next();
@@ -395,7 +395,7 @@ public class MitgliedBean implements AutoRestBean
 
   /**
    * Zusatzbeitrag einem Mitglied zuweisen.
-   * 
+   *
    * @return Der Zusatzbeitrrag.
    * @throws Exception
    */
@@ -446,7 +446,7 @@ public class MitgliedBean implements AutoRestBean
       {
         z.setStartdatum(Datum.toDate(startdatum));
       }
-      
+
 
       String faelligkeit = request.getParameter("faelligkeit");
       if (faelligkeit != null && faelligkeit.length() != 0)
@@ -464,7 +464,7 @@ public class MitgliedBean implements AutoRestBean
               "Intervall nicht vorhanden: " + intervall);
         z.setIntervall(Integer.parseInt(intervall));
       }
-      else 
+      else
         z.setIntervall(IntervallZusatzzahlung.KEIN);
 
       String endedatum = request.getParameter("endedatum");
@@ -500,7 +500,7 @@ public class MitgliedBean implements AutoRestBean
         }
         z.setBuchungsklasseId(Long.parseLong(it.next().getID()));
       }
-      
+
       String steuer = request.getParameter("steuer");
       // Bei 0 setzen wir keine Steuer
       if (steuer != null && !"0".equals(steuer))
@@ -510,12 +510,12 @@ public class MitgliedBean implements AutoRestBean
           throw new ApplicationException(
               "Steuer nur möglich, wenn auch eine Buchungsart angegeben ist.");
         }
-      
+
         DBIterator<Steuer> it = Einstellungen.getDBService()
             .createList(Steuer.class);
         it.join("buchungsart");
         it.addFilter("buchungsart.id = steuer.buchungsart");
-        
+
         it.addFilter("buchungsart.art = ?", ba.getArt());
         it.addFilter("satz = ?", steuer);
         if (it.size() == 0)
@@ -575,7 +575,7 @@ public class MitgliedBean implements AutoRestBean
 
   /**
    * Liefert die Eigenschaften eines Mitglied.
-   * 
+   *
    * @return Die Eigenschaften des Mitglies.
    * @throws Exception
    */
