@@ -227,6 +227,62 @@
     	<artifactId>jakarta.mail</artifactId>
     	<version>2.0.5</version>
     </dependency>
+    <dependency>
+    	<groupId>javax.servlet</groupId>
+    	<artifactId>javax.servlet-api</artifactId>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/../jameica.webadmin/lib/javax.servlet-api-3.1.0.jar</systemPath>
+     	<version>3.1.0</version>
+    </dependency>
+    <dependency>
+    	<groupId>org.json</groupId>
+    	<artifactId>json</artifactId>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/../jameica.webadmin/lib/json-20210307.jar</systemPath>
+      <version>20210307</version>
+    </dependency>
+    <dependency>
+    	<groupId>de.jost_net.obantoo</groupId>
+    	<artifactId>obantoo</artifactId>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/../hibiscus/lib/obantoo-bin-2.1.12.jar</systemPath>
+      <version>2.1.12</version>
+    </dependency>
+    <dependency>
+    	<groupId>de.willuhn.datasource</groupId>
+    	<artifactId>datasource</artifactId>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/../jameica/lib/de_willuhn_ds/de_willuhn_ds.jar</systemPath>
+      <version>0.0.0</version>
+    </dependency>
+    <dependency>
+    	<groupId>de.willuhn.util</groupId>
+    	<artifactId>util</artifactId>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/../jameica/lib/de_willuhn_util/de_willuhn_util.jar</systemPath>
+      <version>0.0.0</version>
+    </dependency>
+    <dependency>
+    	<groupId>de.willuhn.jameica</groupId>
+    	<artifactId>jameica</artifactId>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/../jameica/releases/jameica-lib.jar</systemPath>
+      <version>2.10.5</version>
+    </dependency>
+    <dependency>
+    	<groupId>de.willuhn.jameica</groupId>
+    	<artifactId>webadmin</artifactId>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/../jameica.webadmin/releases/jameica.webadmin-lib.jar</systemPath>
+      <version>2.11.0</version>
+    </dependency>
+    <dependency>
+    	<groupId>io.github.openjverein</groupId>
+    	<artifactId>jverein</artifactId>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/../jverein/releases/jverein-lib.jar</systemPath>
+      <version>3.2.0</version>
+    </dependency>
   </dependencies>
 
   <scm>
