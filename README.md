@@ -13,8 +13,31 @@ Bisher sind umgesetzt:
 - Erstellen und Ändern von Mitgliedern
 - Zusatzbeiträge erstellen
 
+Kompilierung + Paketierung
+--------------------------
+
+Das Projekt kann mit Maven gebaut und verpackt werden.
+
+Für die Produktion der ausführbaren JAR-Datei dient:
+
+```sh
+mvn compile
+```
+
+Für die Kompilierung der JAR-Datei und Paketierung zusammen mit der plugin.xml dient:
+
+```sh
+mvn package
+```
+
+Das Paket liegt anschließend in `releases/<Versionsnummmer>/jverein.rest.zip`.
+
+Installation
+------------
+
+Das Paket kann in Jameica manuell als Plugin installiert werden.
+
 Lizenz
 ------
 
 jverein.rest steht unter der [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html).
-
